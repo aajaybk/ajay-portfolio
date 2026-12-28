@@ -85,23 +85,21 @@ See `docs/architecture/` for architecture documentation.
 
 ## Repository Structure
 
-```text
 ajay-portfolio/
 ├── frontend/
 ├── backend/
 ├── infrastructure/
-│   ├── docker/
-│   └── terraform/
+│ ├── docker/
+│ └── terraform/
 ├── docs/
-│   ├── architecture/
-│   ├── database/
-│   ├── api/
-│   └── design/
+│ ├── architecture/
+│ ├── database/
+│ ├── api/
+│ └── design/
 ├── .github/
-│   └── workflows/
+│ └── workflows/
 ├── .gitignore
 └── README.md
-```
 
 ## Development Environment
 
@@ -153,4 +151,4 @@ Implementation will proceed incrementally:
 
 ## License
 
-License to be determined before public release.
+## Thank You!
